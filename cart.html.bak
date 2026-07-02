@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="">
+  <title>Document</title>
+ </head>
+ <body>
+  <center>
+<h1>Books Cart</h1>
+<table border=1px>
+<tr><h3>
+<th>S.no</th>
+<th>Book</th>
+<th>Name</th>
+<th>Branch</th>
+<th>Author</th>
+
+</tr>
+<tr>
+<th>1</th><td><img src="book1.jpg" height="100px" width="100px"></td>
+<th>Playing with algebra</th>
+<th>CSD</th>
+<th>Lawrence</th>
+</tr>
+
+
+
+<tr>
+<th>3</th>
+<td><img src="book3.jpg" height="100px" width="100px"></td>
+<th>Machine Learning</th>
+<th>CSBS</th>
+<th>Andy</th>
+</tr>
+
+
+
+</h3>
+</table><br><br>
+
+
+</center>
+ </body>
+</html>
